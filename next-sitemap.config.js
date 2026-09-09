@@ -3,7 +3,7 @@
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
   process.env.SITE_URL ||
-  "https://your-domain.com";
+  "https://www.plumbinginusa.com";
 
 const staticPages = [
   { path: "/", priority: 1.0, changefreq: "daily" },

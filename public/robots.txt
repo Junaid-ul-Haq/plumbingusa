@@ -1,9 +1,4 @@
-# *
 User-agent: *
 Allow: /
 
-# Host
-Host: https://usaplumbingexperts.com
-
-# Sitemaps
-Sitemap: https://usaplumbingexperts.com/sitemap.xml
+Sitemap: https://www.plumbinginusa.com/sitemap.xml
