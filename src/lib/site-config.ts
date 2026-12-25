@@ -7,7 +7,9 @@ export const siteConfig = {
   },
   description:
     "Emergency plumbers, water heater repair, drain cleaning and bathroom installations across New York City and the metro area. Licensed NYC plumbers with fast response in Manhattan, Brooklyn, Queens, the Bronx, Staten Island, Long Island and Westchester.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://your-domain.com",
+  // Single source of truth for the live domain (canonical URLs, sitemap,
+  // robots.txt, Open Graph, JSON-LD). Use the www host with no trailing slash.
+  url: "https://www.plumbinginusa.com",
   phone: {
     display: "(800) 123-4567",
     tel: "+18001234567",
